@@ -10,6 +10,9 @@ Welcome to the shaka-packager wiki!
 
 [![Microsoft C++ Code Analysis](https://github.com/gilbertalgordo/shaka-packager/actions/workflows/msvc.yml/badge.svg)](https://github.com/gilbertalgordo/shaka-packager/actions/workflows/msvc.yml)
 
+[![CodeQL](https://github.com/gilbertalgordo/shaka-packager/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/gilbertalgordo/shaka-packager/actions/workflows/github-code-scanning/codeql)
+
+
 
 
 
