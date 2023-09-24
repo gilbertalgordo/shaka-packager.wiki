@@ -6,6 +6,8 @@ Welcome to the shaka-packager wiki!
 
 [![Validate PR Title](https://github.com/gilbertalgordo/shaka-packager/actions/workflows/validate-pr-title.yaml/badge.svg)](https://github.com/gilbertalgordo/shaka-packager/actions/workflows/validate-pr-title.yaml)
 
+[![CodeQL](https://github.com/gilbertalgordo/shaka-packager/actions/workflows/codeql.yml/badge.svg)](https://github.com/gilbertalgordo/shaka-packager/actions/workflows/codeql.yml)
+
 
 
 
