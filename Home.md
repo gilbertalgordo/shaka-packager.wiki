@@ -8,6 +8,8 @@ Welcome to the shaka-packager wiki!
 
 [![CodeQL](https://github.com/gilbertalgordo/shaka-packager/actions/workflows/codeql.yml/badge.svg)](https://github.com/gilbertalgordo/shaka-packager/actions/workflows/codeql.yml)
 
+[![Microsoft C++ Code Analysis](https://github.com/gilbertalgordo/shaka-packager/actions/workflows/msvc.yml/badge.svg)](https://github.com/gilbertalgordo/shaka-packager/actions/workflows/msvc.yml)
+
 
 
 
