@@ -4,3 +4,6 @@ Welcome to the shaka-packager wiki!
 
 [![Microsoft Defender For Devops](https://github.com/gilbertalgordo/shaka-packager/actions/workflows/defender-for-devops.yml/badge.svg)](https://github.com/gilbertalgordo/shaka-packager/actions/workflows/defender-for-devops.yml)
 
+[![Validate PR Title](https://github.com/gilbertalgordo/shaka-packager/actions/workflows/validate-pr-title.yaml/badge.svg)](https://github.com/gilbertalgordo/shaka-packager/actions/workflows/validate-pr-title.yaml)
+
+
